@@ -1,0 +1,265 @@
+state,indicator,coder_original_score,reviewer_score,final_score,agree_original,agree_final
+Arizona,AV1,2,2,2,1,1
+Arizona,AV2,3,3,3,1,1
+Arizona,AC1,1,1,1,1,1
+Arizona,AC2,0,0,0,1,1
+Arizona,TR1,0,0,0,1,1
+Arizona,TR2,0,0,0,1,1
+Arizona,CF1,3,3,3,1,1
+Arizona,CF2,3,3,3,1,1
+Arizona,FN1,2,2,2,1,1
+Arizona,FN2,1,1,1,1,1
+Arizona,SC1,1,1,1,1,1
+Arizona,SC2,3,3,3,1,1
+Arkansas,AV1,0,0,0,1,1
+Arkansas,AV2,0,0,0,1,1
+Arkansas,AC1,0,0,0,1,1
+Arkansas,AC2,1,1,1,1,1
+Arkansas,TR1,0,0,0,1,1
+Arkansas,TR2,0,0,0,1,1
+Arkansas,CF1,1,1,1,1,1
+Arkansas,CF2,1,1,1,1,1
+Arkansas,FN1,0,0,0,1,1
+Arkansas,FN2,0,0,0,1,1
+Arkansas,SC1,0,0,0,1,1
+Arkansas,SC2,0,0,0,1,1
+California,AV1,1,1,1,1,1
+California,AV2,1,1,1,1,1
+California,AC1,1,1,1,1,1
+California,AC2,0,0,0,1,1
+California,TR1,1,1,1,1,1
+California,TR2,0,0,0,1,1
+California,CF1,1,1,1,1,1
+California,CF2,1,1,1,1,1
+California,FN1,1,1,1,1,1
+California,FN2,1,1,1,1,1
+California,SC1,0,0,0,1,1
+California,SC2,0,0,0,1,1
+Delaware,AV1,2,2,2,1,1
+Delaware,AV2,1,1,1,1,1
+Delaware,AC1,2,2,2,1,1
+Delaware,AC2,0,0,0,1,1
+Delaware,TR1,0,0,0,1,1
+Delaware,TR2,0,0,0,1,1
+Delaware,CF1,2,2,2,1,1
+Delaware,CF2,2,2,2,1,1
+Delaware,FN1,0,0,0,1,1
+Delaware,FN2,0,0,0,1,1
+Delaware,SC1,2,2,2,1,1
+Delaware,SC2,1,2,2,0,1
+Hawaii,AV1,0,1,0,0,0
+Hawaii,AV2,1,1,1,1,1
+Hawaii,AC1,1,1,1,1,1
+Hawaii,AC2,0,0,0,1,1
+Hawaii,TR1,0,0,0,1,1
+Hawaii,TR2,0,0,0,1,1
+Hawaii,CF1,1,1,1,1,1
+Hawaii,CF2,1,1,1,1,1
+Hawaii,FN1,1,1,1,1,1
+Hawaii,FN2,1,1,1,1,1
+Hawaii,SC1,1,1,1,1,1
+Hawaii,SC2,0,0,0,1,1
+Idaho,AV1,1,1,1,1,1
+Idaho,AV2,1,1,1,1,1
+Idaho,AC1,1,1,1,1,1
+Idaho,AC2,0,0,0,1,1
+Idaho,TR1,1,1,1,1,1
+Idaho,TR2,0,0,0,1,1
+Idaho,CF1,1,1,1,1,1
+Idaho,CF2,0,0,0,1,1
+Idaho,FN1,1,1,1,1,1
+Idaho,FN2,1,1,1,1,1
+Idaho,SC1,1,1,1,1,1
+Idaho,SC2,1,1,1,1,1
+Illinois,AV1,1,1,1,1,1
+Illinois,AV2,1,1,1,1,1
+Illinois,AC1,1,1,1,1,1
+Illinois,AC2,1,1,1,1,1
+Illinois,TR1,0,0,0,1,1
+Illinois,TR2,0,0,0,1,1
+Illinois,CF1,1,1,1,1,1
+Illinois,CF2,1,1,1,1,1
+Illinois,FN1,1,1,1,1,1
+Illinois,FN2,1,1,1,1,1
+Illinois,SC1,1,1,1,1,1
+Illinois,SC2,0,0,0,1,1
+Indiana,AV1,1,1,1,1,1
+Indiana,AV2,1,1,1,1,1
+Indiana,AC1,1,1,1,1,1
+Indiana,AC2,0,1,0,0,0
+Indiana,TR1,0,0,0,1,1
+Indiana,TR2,0,0,0,1,1
+Indiana,CF1,1,1,1,1,1
+Indiana,CF2,1,1,1,1,1
+Indiana,FN1,1,1,1,1,1
+Indiana,FN2,1,1,1,1,1
+Indiana,SC1,1,1,1,1,1
+Indiana,SC2,1,1,1,1,1
+Massachusetts,AV1,1,1,1,1,1
+Massachusetts,AV2,1,1,1,1,1
+Massachusetts,AC1,1,1,1,1,1
+Massachusetts,AC2,0,0,0,1,1
+Massachusetts,TR1,0,0,0,1,1
+Massachusetts,TR2,0,0,0,1,1
+Massachusetts,CF1,1,1,1,1,1
+Massachusetts,CF2,1,1,1,1,1
+Massachusetts,FN1,1,1,1,1,1
+Massachusetts,FN2,0,1,0,0,0
+Massachusetts,SC1,1,1,1,1,1
+Massachusetts,SC2,1,1,1,1,1
+Michigan,AV1,0,1,0,0,0
+Michigan,AV2,1,1,1,1,1
+Michigan,AC1,1,1,1,1,1
+Michigan,AC2,0,0,0,1,1
+Michigan,TR1,0,1,0,0,0
+Michigan,TR2,0,0,0,1,1
+Michigan,CF1,0,0,0,1,1
+Michigan,CF2,0,0,0,1,1
+Michigan,FN1,1,1,1,1,1
+Michigan,FN2,1,1,1,1,1
+Michigan,SC1,1,1,1,1,1
+Michigan,SC2,1,1,1,1,1
+Minnesota,AV1,0,0,0,1,1
+Minnesota,AV2,0,1,0,0,0
+Minnesota,AC1,1,1,1,1,1
+Minnesota,AC2,0,0,0,1,1
+Minnesota,TR1,0,0,0,1,1
+Minnesota,TR2,0,0,0,1,1
+Minnesota,CF1,0,0,0,1,1
+Minnesota,CF2,0,0,0,1,1
+Minnesota,FN1,0,1,0,0,0
+Minnesota,FN2,0,0,0,1,1
+Minnesota,SC1,0,0,0,1,1
+Minnesota,SC2,0,0,0,1,1
+Nevada,AV1,1,1,1,1,1
+Nevada,AV2,1,1,1,1,1
+Nevada,AC1,0,0,0,1,1
+Nevada,AC2,0,0,0,1,1
+Nevada,TR1,0,0,0,1,1
+Nevada,TR2,0,0,0,1,1
+Nevada,CF1,1,1,1,1,1
+Nevada,CF2,1,1,1,1,1
+Nevada,FN1,0,1,0,0,0
+Nevada,FN2,0,0,0,1,1
+Nevada,SC1,1,1,1,1,1
+Nevada,SC2,1,1,1,1,1
+New Jersey,AV1,0,1,0,0,0
+New Jersey,AV2,0,0,0,1,1
+New Jersey,AC1,1,1,1,1,1
+New Jersey,AC2,0,0,0,1,1
+New Jersey,TR1,1,1,1,1,1
+New Jersey,TR2,0,0,0,1,1
+New Jersey,CF1,1,1,1,1,1
+New Jersey,CF2,0,1,0,0,0
+New Jersey,FN1,1,1,1,1,1
+New Jersey,FN2,1,1,1,1,1
+New Jersey,SC1,1,1,1,1,1
+New Jersey,SC2,1,1,1,1,1
+Ohio,AV1,1,1,1,1,1
+Ohio,AV2,1,1,1,1,1
+Ohio,AC1,1,1,1,1,1
+Ohio,AC2,0,0,0,1,1
+Ohio,TR1,0,0,0,1,1
+Ohio,TR2,0,0,0,1,1
+Ohio,CF1,1,1,1,1,1
+Ohio,CF2,1,1,1,1,1
+Ohio,FN1,1,1,1,1,1
+Ohio,FN2,1,1,1,1,1
+Ohio,SC1,1,1,1,1,1
+Ohio,SC2,1,1,1,1,1
+Pennsylvania,AV1,2,2,2,1,1
+Pennsylvania,AV2,1,3,1,0,0
+Pennsylvania,AC1,3,3,3,1,1
+Pennsylvania,AC2,1,1,1,1,1
+Pennsylvania,TR1,1,1,1,1,1
+Pennsylvania,TR2,1,1,1,1,1
+Pennsylvania,CF1,3,3,3,1,1
+Pennsylvania,CF2,3,3,3,1,1
+Pennsylvania,FN1,1,2,1,0,0
+Pennsylvania,FN2,1,1,1,1,1
+Pennsylvania,SC1,1,1,1,1,1
+Pennsylvania,SC2,3,3,3,1,1
+Rhode Island,AV1,1,1,1,1,1
+Rhode Island,AV2,1,1,1,1,1
+Rhode Island,AC1,1,1,1,1,1
+Rhode Island,AC2,1,1,1,1,1
+Rhode Island,TR1,0,0,0,1,1
+Rhode Island,TR2,0,0,0,1,1
+Rhode Island,CF1,0,1,0,0,0
+Rhode Island,CF2,0,0,0,1,1
+Rhode Island,FN1,1,1,1,1,1
+Rhode Island,FN2,1,1,1,1,1
+Rhode Island,SC1,1,1,1,1,1
+Rhode Island,SC2,1,1,1,1,1
+South Carolina,AV1,2,2,2,1,1
+South Carolina,AV2,1,1,1,1,1
+South Carolina,AC1,1,1,1,1,1
+South Carolina,AC2,2,2,2,1,1
+South Carolina,TR1,0,0,0,1,1
+South Carolina,TR2,0,0,0,1,1
+South Carolina,CF1,2,2,2,1,1
+South Carolina,CF2,2,2,2,1,1
+South Carolina,FN1,1,1,1,1,1
+South Carolina,FN2,0,0,0,1,1
+South Carolina,SC1,2,2,2,1,1
+South Carolina,SC2,2,3,2,0,0
+Utah,AV1,1,1,1,1,1
+Utah,AV2,3,3,3,1,1
+Utah,AC1,2,3,2,0,0
+Utah,AC2,0,0,0,1,1
+Utah,TR1,2,1,1,0,1
+Utah,TR2,0,0,0,1,1
+Utah,CF1,3,3,3,1,1
+Utah,CF2,3,3,3,1,1
+Utah,FN1,1,1,1,1,1
+Utah,FN2,1,1,1,1,1
+Utah,SC1,1,1,1,1,1
+Utah,SC2,3,3,3,1,1
+Vermont,AV1,1,0,0,0,1
+Vermont,AV2,1,1,1,1,1
+Vermont,AC1,1,1,1,1,1
+Vermont,AC2,0,1,0,0,0
+Vermont,TR1,0,0,0,1,1
+Vermont,TR2,0,0,0,1,1
+Vermont,CF1,1,1,1,1,1
+Vermont,CF2,1,1,1,1,1
+Vermont,FN1,1,1,1,1,1
+Vermont,FN2,1,1,1,1,1
+Vermont,SC1,0,0,0,1,1
+Vermont,SC2,1,1,1,1,1
+Virginia,AV1,2,3,3,0,1
+Virginia,AV2,1,1,1,1,1
+Virginia,AC1,2,3,3,0,1
+Virginia,AC2,2,3,2,0,0
+Virginia,TR1,0,0,0,1,1
+Virginia,TR2,0,0,0,1,1
+Virginia,CF1,3,3,3,1,1
+Virginia,CF2,3,3,3,1,1
+Virginia,FN1,1,1,1,1,1
+Virginia,FN2,1,1,1,1,1
+Virginia,SC1,2,2,2,1,1
+Virginia,SC2,3,3,3,1,1
+Washington,AV1,0,1,0,0,0
+Washington,AV2,0,0,0,1,1
+Washington,AC1,0,1,0,0,0
+Washington,AC2,0,0,0,1,1
+Washington,TR1,0,0,0,1,1
+Washington,TR2,0,0,0,1,1
+Washington,CF1,0,1,0,0,0
+Washington,CF2,0,1,0,0,0
+Washington,FN1,1,1,1,1,1
+Washington,FN2,0,1,0,0,0
+Washington,SC1,1,1,1,1,1
+Washington,SC2,0,0,0,1,1
+West Virginia,AV1,1,1,1,1,1
+West Virginia,AV2,1,1,1,1,1
+West Virginia,AC1,1,1,1,1,1
+West Virginia,AC2,0,0,0,1,1
+West Virginia,TR1,0,0,0,1,1
+West Virginia,TR2,0,0,0,1,1
+West Virginia,CF1,1,1,1,1,1
+West Virginia,CF2,1,1,1,1,1
+West Virginia,FN1,1,1,1,1,1
+West Virginia,FN2,0,0,0,1,1
+West Virginia,SC1,1,1,1,1,1
+West Virginia,SC2,1,1,1,1,1

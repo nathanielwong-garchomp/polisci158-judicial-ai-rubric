@@ -14,6 +14,8 @@ These are the supplementary data files for a POLISCI 158 paper. The paper scores
 | `coding_long.csv` | 264 (22 scored states × 12 indicators) | Each indicator score with its document, provision pinpoint, paraphrase and reason. |
 | `documents.csv` | 102 | Every statewide document found, whether it is binding or advisory, and whether it counted. |
 | `flags.csv` | 172 | Every judgment call flagged during coding. |
+| `review_disagreements.csv` | 60 | Every indicator the reviewer questioned. 27 rows have `type` = `score` (the scores differed) and 33 have `type` = `doc_concern_only` (same score, but a concern about the document). Each row records the author's decision. |
+| `agreement_by_indicator.csv` | 264 (22 scored states × 12 indicators) | Coder's original score, reviewer's score and final score for every indicator, with agreement flags. |
 
 ## The rubric in brief
 
@@ -97,6 +99,17 @@ Totals run from 0 to 36, and each total falls into one of these tiers:
 | `indicator` | Indicator code, or `document` for a call about whether a document counts or its status |
 | `flag` | One-line description of the judgment call |
 
+### `agreement_by_indicator.csv`
+| Column | Meaning |
+|---|---|
+| `state` | U.S. state (only the 22 scored states) |
+| `indicator` | Indicator code (AV1 … SC2) |
+| `coder_original_score` | The coder agent's score (0–3), before the author's rulings |
+| `reviewer_score` | The blind reviewer agent's score (0–3) |
+| `final_score` | The final score (0–3), as in `coding_long.csv` |
+| `agree_original` | 1 if `coder_original_score` equals `reviewer_score`, else 0 |
+| `agree_final` | 1 if `final_score` equals `reviewer_score`, else 0 |
+
 ## How the coding was done and how agreement was computed
 
 **Coding:**
@@ -112,3 +125,15 @@ Totals run from 0 to 36, and each total falls into one of these tiers:
 - **A limit:** coder and reviewer are the same kind of model, so this is a consistency check, not independent human inter-coder reliability.
 
 A "None" status means a search turned up no qualifying document. It does not prove that no policy exists.
+
+## Recomputing the agreement
+
+```python
+import pandas as pd
+a = pd.read_csv("agreement_by_indicator.csv")
+print(a["agree_original"].sum(), "of", len(a))   # 237 of 264
+print((a["agree_original"] == 0).sum())          # 27 differ
+print(a["agree_final"].sum(), "of", len(a))      # 242 of 264
+```
+
+The 27 rows where `agree_original` is 0 are the 27 rows of `review_disagreements.csv` with `type` = `score`.
