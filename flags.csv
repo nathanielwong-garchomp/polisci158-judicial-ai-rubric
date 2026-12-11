@@ -1,0 +1,173 @@
+state,indicator,flag
+Alaska,document,"text_not_retrieved: ACS Policy for Court Staff and Judicial Officers on Using AI (v1.2, Jun 2026) found only as a LawSites-hosted copy; not on courts.alaska.gov. Non-court copy saved for reference only, not scored"
+Arizona,AV1,"2 vs 3: § I(1) requires staff to get the judicial officer's approval before using AI material for the judge; this is approval to use, not a review step, so not counted as a mechanism"
+Arizona,AV2,'Hallucinated output' read as naming fabricated facts/citations; citations not named expressly
+Arizona,AC1,"1 vs 2: R-26-0020 is a binding Supreme Court order, but the accountability language is a recognition, not an operative command"
+Arizona,TR1,"0 vs 1: AISC § 3 (consult supervising authority) is internal consultation, not disclosure"
+Arizona,FN1,1 vs 2: bias appears as one item in a binding review duty rather than a standalone anti-bias duty
+Arizona,FN2,"§ H pre-deployment testing is not bias testing, so not scored 3"
+Arizona,SC1,1 vs 2: the recognition is in a binding order but is not phrased as an operative prohibition
+Arizona,SC2,"Tiers are tool categories (with content limits), not categories of adjudicative use"
+Arizona,document,"R-26-0020 (order denying proposed Rule 135) counted as a document applying to judges; its AI statements are prefatory recognitions, so scored as at most 1"
+Arizona,document,"AISC Ethical Best Practices counted as advisory guidance for judges (committee-issued, 'should' terms)"
+Arkansas,AC2,"1 vs 2: names the Code of Judicial Conduct, but only as a rule that 'may be' violated, not as a sanction for breaching AO 25"
+Arkansas,CF1,"1 vs 2: § 2(a)(3) 'anyone else with access to internal CourtConnect' might include judges; unclear, so not credited"
+Arkansas,SC2,0 vs 1: public/private LLM distinction and Automation Committee approval could be read as rough tiering
+Arkansas,document,"Counts: § 1 applies to 'everyone participating in the court system' and lists the Code of Judicial Conduct, so it reaches judges; § 2 bar names only staff, clerks, and CourtConnect users. Counted on § 1 alone"
+Arkansas,document,Text transcribed from screenshots of the official opinions.arcourts.gov viewer (get_page_text did not return the body)
+California,AC1,0 vs 1: responsibility is only implied by the verify/remove duties
+California,TR1,0 vs 1: 'consider whether to disclose' is a borderline encouragement; scored 1
+California,FN2,"Rubric fit: (b)(4) is a remediation step, not 'awareness'; 1 is the only level open to an advisory document"
+California,SC1,0 vs 1: the standard is cautionary overall but contains no caution about AI making decisions
+California,SC2,Adjudicative vs non-adjudicative split is not counted as risk tiers
+Colorado,document,LTAC initial recommendations due 2026-10-01; no evidence of adoption by 2026-12-07; latest posted item is the 2026-10-01 agenda.
+Connecticut,document,"JBAPPM Policy 1013 not counted: scope (§ 4.0) covers Branch 'employees and affiliated entities' (consultants, contractors, vendors); judges not named, so coverage of judges is unclear"
+Connecticut,document,"Status None rests on exclusion of Policy 1013; if judges are treated as covered, Connecticut would need full coding (1013 has binding 'must/shall' LLM rules, standard citation language, supervisory approval)"
+Delaware,AV1,"Binding duty is framed as ensuring accuracy, not an explicit verify-the-output step; 1 vs 2 call"
+Delaware,CF1,Bar reaches only non-approved tools; a single general definition judged not to be 'defined data categories' (2 vs 3)
+Delaware,CF2,Approved-tool rule is tied to state resources; non-approved tools off state systems are limited only by the data bar
+Delaware,SC1,"Bar is on 'decision-making function' generally, not guilt/sentence/bail by name; scored 2"
+Delaware,SC2,"0/1/2 call: approved vs non-approved is a tool split, not tiers of use"
+Delaware,document,Primary PDF obtained via WebFetch of the official courts.delaware.gov URL after curl was rejected by the site
+Florida,document,"AOSC26-12 checked in full: filer-focused; bars local AI disclosure rules and preserves courts' authority over employees' AI use, but does not govern judges' own use. Not counted."
+Florida,document,"JEAC and JQC: no opinion or guidance on judges' AI use found; JEAC opinion index page did not render via fetch and site search returned nothing, so confirmation rests on search results."
+Hawaii,AV1,0 vs 1: RAG passage notes results can be checked for accuracy but does not urge judges to check
+Hawaii,AC1,0 vs 1: responsibility is implied only through quoted Code provisions
+Hawaii,TR1,0 vs 1: quoted ex parte disclosure rule is not applied to AI use
+Hawaii,SC1,"0 vs 1: caution is about impact on decision-making, not a bar"
+Hawaii,document,"Judiciary Guardrails v1.0 (App. 3) not counted: its own applicability sentence lists employees, temporary hires, contractors and vendors, not judges, although the report body says they are intended for justices and judges. Unclear coverage, so excluded"
+Hawaii,document,"Counted document is the CJ-approved memo to justices and judges (App. 2), undated and reproduced only inside the Dec. 2025 committee report; treated as advisory (summary of Code provisions, 'should' terms)"
+Idaho,document,Guiding Principles counted as advisory: approved by the Idaho Supreme Court but a statement of values (mandatory wording is hortatory); approval order and exact date not located
+Idaho,document,Principles text retrieved only as an image in Appendix C of the official Aug. 2026 report; no standalone official copy found
+Idaho,document,Draft IT-000 Acceptable Use Policy and draft AI Governance Committee order not counted: marked DRAFT; no adoption found by 2026-12-07
+Idaho,AV1,0 vs 1: no direct instruction to verify a given output; monitoring/validation language read as encouragement
+Idaho,AC2,0 vs 1: a redress or review mechanism for errors is not action against violators
+Idaho,TR1,0 vs 1: institutional public information-sharing rather than case-level disclosure to parties
+Idaho,TR2,System documentation language not counted as a disclosure record
+Idaho,CF2,"0 vs 1: data-security language is generic, not about third-party tools"
+Illinois,AV1,"Binding vs advisory: policy issued as a court 'policy' via press release, not by rule or order; would be 2 if treated as binding"
+Illinois,AC1,Binding vs advisory: would be 2 if the policy is treated as binding
+Illinois,AC2,0 vs 1: 'will not be tolerated' and the reminder that the Code applies are read as a vague consequence; no sanction named
+Illinois,TR1,"0 vs 1: the only disclosure text runs against requiring disclosure, and it concerns pleadings"
+Illinois,CF1,Binding vs advisory: would be 3 (mandatory bar plus defined categories) if the policy is treated as binding
+Illinois,FN1,Binding vs advisory: possibly 2 if the policy is treated as binding
+Illinois,SC1,0 vs 1: responsibility statement read as a general caution on AI in decisions; the policy otherwise authorizes judges' AI use
+Illinois,document,"Policy status unclear (court 'policy' with 'must' language but no adopting order or rule); treated as advisory. If binding, total rises from 9 to about 14 (Partial)"
+Indiana,AC2,0 vs 1: optional sample clause on employee discipline; not applied to judges
+Indiana,TR1,"0 vs 1: checklist mention of internal AI use disclosures is an oversight item for local policy drafters, not disclosure"
+Indiana,TR2,"0 vs 1: logging suggestion is a drafting option, not a disclosure record"
+Indiana,SC2,"Tiers are offered as local options, not set by the document"
+Indiana,document,"Model toolkit counted as advisory statewide guidance on judges' own use; alternative view: a template for local policies is not itself a policy on judges' use, which would make Indiana None"
+Indiana,document,Internal SC/OJA AI policy not counted: text not public and described as employee-only; unclear whether it reaches the justices
+Iowa,document,ch. 27 not counted (effective 2027-01-01); the public AI tool list (pilots approved) exists before that date but operates under ch. 27
+Kansas,document,Confirmation partly limited: kscourts.gov blocked automated access (403); relied on search results and Oct 2026 commentary that no statewide policy exists.
+Kentucky,document,Lead CSV pointed to SCO 2025-30; full text has no AI provisions. LawSites survey mentions 'AI-related controls' within judicial IT operations; none found publicly.
+Louisiana,document,text_not_retrieved: Technology Commission Gen AI Guidelines (2025-10-03) hosted only on lajudicialcollege.org behind a registered-user login (302 to Access Denied); no lasc.org copy found
+Maryland,document,text_not_retrieved: AI Guidelines/Acceptable Use Policy on CourtNet intranet; also unverified whether it covers judges
+Maryland,document,"JIS Information Security Policy (public, binding) not scored: its AI section only incorporates the unretrieved Guidelines"
+Massachusetts,AV1,Binding vs advisory: 'must' would be 2 if the guidelines were binding; no adopting order found
+Massachusetts,AV2,Binding vs advisory cap
+Massachusetts,AC1,Binding vs advisory cap
+Massachusetts,AC2,0 vs 1: reference to consistency with ethical codes is not a consequence for violation
+Massachusetts,CF1,Binding vs advisory cap
+Massachusetts,CF2,Binding vs advisory cap
+Massachusetts,FN2,0 vs 1: the risk paragraph that names bias then calls for caution generally; could be read as encouraging awareness of bias
+Massachusetts,SC1,"Binding vs advisory: a categorical bar on legal work (covering adjudication) would be at least 2 if binding; guilt, sentence, and bail not named"
+Massachusetts,SC2,Binding vs advisory cap
+Massachusetts,document,"Binding vs advisory: issued by the SJC as 'Guidance' titled 'guidelines'; uses 'shall apply'/'must' and says it is the user's responsibility to follow it, but no adopting order, compliance-required statement, or discipline found; treated as advisory per brief"
+Massachusetts,document,"Secondary sources quote a line that AI should not perform core judicial functions; that line does not appear in the official mass.gov text retrieved 2026-12-10, so not used"
+Michigan,document,Judicial Council Gen AI Workgroup report (Oct. 2024) not counted: recommendations only; disclaimer says it is not the official position or policy of the Supreme Court or SCAO
+Michigan,document,"JI-155 counted as a judicial ethics advisory opinion (advisory); issued by State Bar of Michigan Standing Committee on Judicial Ethics and retrieved from michbar.org, not a court host"
+Michigan,AV1,0 vs 1: 'used properly' is not a verification instruction
+Michigan,AC1,"0 vs 1: responsibility implied, not stated"
+Michigan,TR1,0 vs 1: the on-the-record advice is ambiguous about disclosing AI use; resolved down
+Michigan,CF1,0 vs 1: confidentiality appears only as an example of orders on lawyers
+Michigan,SC2,"0 vs 1 / 1 vs 2: decide-vs-inform distinction read as noting riskier uses, not tiers"
+Minnesota,AV2,0 vs 1: 'unintended behavior' could be read as a general mention of limitations; scored down
+Minnesota,AC1,"Responsibility sits with 'the Branch', not the judge"
+Minnesota,TR1,"0 vs 1: 'transparent and auditable' concerns Branch-deployed systems, not disclosure"
+Minnesota,FN1,0 vs 1: 'fair and just use' does not name bias; scored down
+Minnesota,document,"Policy 704 treated as advisory (principles; no order, compliance clause or discipline clause) despite the Judicial Council being the branch's governing body"
+Minnesota,document,Primary PDF could not be saved (bot protection); text extracted from the official PDF in a browser and saved as .txt
+Nevada,document,Guide counted as advisory: educational reference sheet with no stated status or date on its face; Feb. 2025 date from secondary sources only
+Nevada,document,"PDF behind Cloudflare challenge; read in browser and saved as screenshots plus transcript, cross-checked against the official HTML page text"
+Nevada,AC1,"0 vs 1: the supplement-not-replacement point is about scope, not responsibility"
+Nevada,FN1,0 vs 1: passing mentions of fairness and impartiality are not an acknowledgment of bias risk; resolved down
+Nevada,SC2,0 vs 1: the sensitive-or-high-stakes caution is a minimal risk distinction
+New Jersey,AV1,0 vs 1: institution-level accuracy oversight is not an encouragement to check output
+New Jersey,AV2,"0 vs 1: accuracy named only as a goal, not as a risk"
+New Jersey,AC1,0 vs 1: responsibility only implied by the autonomy language
+New Jersey,CF2,0 vs 1: system security language is not about third-party tools
+New Jersey,document,"Statement of Principles approved by the Supreme Court; treated as advisory (principles), capping all scores at 1"
+New Mexico,document,CJ memo (2026-03-16) is binding and covers judges but only AI note-takers in meetings; treated like Cal. Rule 10.430 (outside deciding cases) and not counted. User should decide; provisional total about 5-6 if counted.
+New Mexico,document,"Interim Guidelines for Legal Professionals: attorney-ethics framing, 'legal professionals' undefined though emailed to the judiciary; unclear whether judges covered, so not counted. Even if counted, advisory (cap 1)."
+New Mexico,document,"LawSites dispute resolved: the 'May 2026' item is a 2026-05-07 email recirculating guidelines finalized in 2025 plus the CJ memo, hosted on the court HR site."
+New York,document,text_not_retrieved: nycourts.gov returns Cloudflare challenge/403; copy hosted by Ohio Supreme Court exists but was not retrieved (non-NY host; fetch denied)
+North Dakota,document,AO 36 not counted: covers 'court employees'; unclear whether judges are covered despite Code of Judicial Conduct reference; status None pending user decision
+Ohio,document,"Ethics Guide counted as advisory: nonbinding Board staff guidance, not a formal Board opinion; addresses judges' own adjudicative use"
+Ohio,document,"Sup.R. 9.09 (formerly 87) not counted: binding, but regulates court interpretation/translation services, not the judge's own work deciding cases; user may wish to review"
+Ohio,AC2,0 vs 1: Code-of-Judicial-Conduct framing implies discipline but none is stated for judges
+Oklahoma,document,"2026 OK 19 says the Court does not discourage AI use in Oklahoma courts if it meets legal and ethical standards, but never names judges; coverage of judges' own use unclear, so not counted (rule 1). If the user reads it as covering judges, it would score at most low 1s (advisory-toned permission, no verification duty for judges)."
+Pennsylvania,AV1,Explicit review duty is in Commentary; binding force of commentary unclear
+Pennsylvania,AV2,Would be 2-3 if commentary binding (approved-tools and research-tool limits could be controls)
+Pennsylvania,AC2,Policy itself silent (0); JEAB advisory link to Code supplies 1
+Pennsylvania,TR1,1 vs 2: disclosure only if a supervisor requires it
+Pennsylvania,TR2,Advisory log suggestion; policy 3(C) also notes disclosure 'in their work product'
+Pennsylvania,FN1,Would be 2 if commentary binding
+Pennsylvania,SC1,Policy silent; advisory JEAB supplies 1
+Pennsylvania,SC2,Permitted-use list is non-exhaustive; possible 2
+Pennsylvania,document,"Policy Commentary treated as non-binding explanatory text (resolve downward); affects AV1, AV2, FN1"
+Pennsylvania,document,Policy PDF has 11 pages; extracted text ends at p.7 (remaining pages appear blank)
+Rhode Island,AC1,"0 vs 1: responsibility is implied through the safe-harbor and supervisory discussion, not stated"
+Rhode Island,AC2,Binding vs advisory: discipline references sit inside guidelines the order says carry no force of law
+Rhode Island,CF1,0 vs 1: confidentiality appears only as a staff-training topic
+Rhode Island,SC2,Possible two-tier structure (consult vs rely); capped at 1 by advisory status
+Rhode Island,document,"Binding vs advisory: adopted by Supreme Court order, but the order states the guidelines are advisory and carry no force of law; coded advisory"
+South Carolina,AV1,Human 'oversight and approval' judged not to be a defined second-person review or cite-check (2 vs 3)
+South Carolina,AC1,0 vs 1: responsibility only implied by oversight duty and supervisory authority
+South Carolina,TR2,Code-documentation rule not counted as a usage record
+South Carolina,CF1,"Possible 3: incorporates Acceptable Use and Information Security policies (not retrieved), so special handling unverified"
+South Carolina,FN2,"0 vs 1: general training commitment, bias appears only in the risk list"
+South Carolina,SC1,Possible 3: generic discipline clause (c)(8) may count as the sanction mechanism; bar does not name guilt/sentence/bail
+South Carolina,SC2,"Range 1-3: tiers are implicit, and tool pre-approval by the Court could supply the 3-level process"
+South Carolina,document,Incorporated Acceptable Use and Information Security policies not retrieved
+South Dakota,document,"text_not_retrieved: no official copy of UJS employee AI guidelines; excerpts suggest employee-only scope, judge coverage unclear"
+Texas,document,Dec 2026 final order on TRCP 13 not verified on txcourts.gov; excluded regardless as filer-only.
+Utah,AV1,1 vs 2: 'may not rely solely' is prohibitive but not an explicit duty to verify; resolved downward
+Utah,AV2,Binding status of a Judicial Council policy (see document flag)
+Utah,AC1,2 vs 3: judge approves staff AI use (¶4) but is not made responsible for it; no defined chain
+Utah,TR1,"2 vs 3: trigger and recipient are specified, but disclosure is internal only, not to parties; resolved downward"
+Utah,CF2,"Approved list itself is on the intranet; HR page copy lists ChatGPT, Claude, Gemini, Copilot, NotebookLM, etc."
+Utah,FN2,"1 vs 2: required training on 'limitations and risks' may cover bias, but the text does not say so"
+Utah,SC1,1 vs 2: 'does not replace human judgment' is binding in tone but names no barred decisions
+Utah,SC2,"Tiers are by tool and data sensitivity, not by decision risk; 2 is arguable"
+Utah,document,"Judicial Council policy treated as binding (mandatory wording, only-authorized-use framing, Council adoption) though no adopting order or discipline clause; text from Council meeting packet, intranet version not seen"
+Vermont,AV1,Unclear whether 'court users' includes judges; 'expected to' read as hortatory
+Vermont,AC1,0 vs 1: responsibility implied by applying the judicial conduct code
+Vermont,AC2,0 vs 1: applying the conduct code implies the usual discipline route but the directive does not say so
+Vermont,CF1,1 vs 2: binding wording but judge coverage of 'court users' unclear and no express input bar
+Vermont,FN2,"1 vs 2/3: impact evaluation and monitoring are not bias-specific; training is planned, not required"
+Vermont,SC1,0 vs 1: general concerns in § I do not address AI in decisions
+Vermont,SC2,Approval body exists but no tiers; 'should consult' applies to employees
+Vermont,document,"Directive binding, but most duties run to 'court users'/'employees'; judge coverage of those clauses unclear and resolved downward"
+Virginia,AV1,2 vs 3: one-time compliance certification (¶2) is not an attestation tied to verifying output
+Virginia,AV2,"1 vs 3: 'not assumed truthful' approaches naming false output; if read as naming the risk, vetted-tool list and training make it 3"
+Virginia,AC1,2 vs 3: supervisors approve and limit staff use but are not made responsible for it
+Virginia,AC2,"2 vs 3: incident reporting is a named process, but discipline link reaches employees; for judges the Canons are only 'considered in tandem'"
+Virginia,TR1,"Department-wide use must be registered with DJIT (¶5); treated as administration, not disclosure"
+Virginia,CF1,Bar applies to non-listed tools only; vetted tools carry no further limits (¶3)
+Virginia,FN2,0 vs 1 / 1 vs 2: training content on bias not stated
+Virginia,SC1,2 vs 3: right to challenge AI recommendations may be a mechanism; no required statement or sanction
+Virginia,SC2,"Tiers are by tool, not by decision risk; 2 is arguable"
+Virginia,document,Judge coverage via 'all individuals subject to the administrative authority of the Chief Justice'; enforcement clause tied to employee conduct rules
+Washington,AV2,0 vs 1: only a generic 'promise and risk' line
+Washington,AC1,0 vs 1: 'independent judgment' and 'accountability' value could be read as implying the judge owns AI-assisted work
+Washington,TR1,0 vs 1: transparency named only as a general value
+Washington,CF1,0 vs 1: privacy/data-security commitment could be read as encouraging caution with sensitive data
+Washington,FN2,"0 vs 1: the 'avoids compounding bias' line is counted once, under FN1"
+Washington,document,"JISC AI Guidelines not counted: scope is JIS users and JIS data; unclear whether it reaches judges' own work deciding cases. Counting it would add up to +4 (AV1, AC1, CF1, CF2 to 1)"
+Washington,document,"JISC Guidelines text taken from the meeting-packet draft (marked 'Approved: XXX XX, 2025'); no final standalone copy found"
+West Virginia,AC2,"0 vs 1: issuer (JIC) is the judicial discipline body, but the opinion states no consequence"
+West Virginia,FN2,0 vs 1: the bias warnings could be read as encouraging awareness of bias
+West Virginia,document,Rule 2.5 technology-competence comment (reported 2026-08-25) not retrieved; treated as not AI-specific
+Utah,document,RESOLVED by user 2026-12-10: Judicial Council policy treated as binding.
